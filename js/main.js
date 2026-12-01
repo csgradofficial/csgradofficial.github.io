@@ -4,6 +4,14 @@ const NAV_HTML = `
   <div class="nav-container">
     <a href="index.html" class="nav-logo-left">
       <img src="logos/csgradlogo.jpeg" alt="CSGRAD Logo" />
+      <svg class="santa-hat" viewBox="0 0 64 56" aria-hidden="true" focusable="false">
+        <g transform="rotate(22 32 40)">
+          <path d="M10 40 C 14 22, 26 8, 46 6 C 52 6, 56 10, 54 16 C 44 16, 46 28, 52 40 Z" fill="#c8102e"/>
+          <path d="M26 16 C 34 10, 42 8, 48 8" stroke="#e8414f" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+          <rect x="6" y="37" width="50" height="11" rx="5.5" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+          <circle cx="55" cy="16" r="6" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+        </g>
+      </svg>
     </a>
     <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
     <ul class="nav-links">

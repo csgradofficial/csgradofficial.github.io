@@ -66,7 +66,19 @@ a:hover { text-decoration: underline; }
     radial-gradient(closest-side, var(--white) 88%, transparent 89%),
     repeating-conic-gradient(var(--white) 0 calc(180deg / var(--teeth)), transparent 0 calc(360deg / var(--teeth)));
 }
-.nav-logo-left  { justify-self: start; }
+.nav-logo-left  { justify-self: start; position: relative; }
+/* Seasonal: small Santa hat perched on the top-left of the CSGRAD gear,
+   clear of the logo text. Remove the <svg class="santa-hat"> in js/main.js after the holidays. */
+.santa-hat {
+  position: absolute;
+  top: -10px;
+  left: -8px;
+  width: 58px;
+  transform: scaleX(-1); /* mirror so the hat tilts and flops toward the left */
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));
+}
 .nav-logo-right { justify-self: end; }
 .nav-logo-left img {
   height: 114px;
